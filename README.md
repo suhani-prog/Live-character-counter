@@ -1,18 +1,45 @@
-# React + Vite
+# 📝 Live Character Counter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React component that implements a textarea with a live character counter.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Controlled textarea input
+- Real-time character counting
+- Counter turns **yellow** at 80% of the limit
+- Counter turns **red** when the limit is exceeded
+- Submit button is disabled when over the limit
+- Clean and minimal UI
 
-## React Compiler
+## 🛠 Tech Stack
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- React
+- useState Hook
+- Conditional className styling
 
-Note: This will impact Vite dev & build performances.
+## 📦 Installation
 
-## Expanding the ESLint configuration
+```bash
+git clone https://github.com/your-username/live-character-counter.git
+cd live-character-counter
+npm install
+npm start
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🧠 How It Works
+
+- useState stores the textarea value
+- Character count updates on every change
+- When count reaches 80% of max limit → warning state (yellow)
+- When count exceeds limit → error state (red)
+- Submit button becomes disabled if over the limit
+
+## 📂 Project Structure
+
+```
+src/
+ ├── App.js
+ ├── components/
+ │    └── CharacterCounter.js
+ └── styles.css
+```
